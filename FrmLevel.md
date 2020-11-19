@@ -10,6 +10,7 @@ The main game window.
 * frmBattle (FrmBattle)
 * frmInventory (FrmInventory)
 * PlayerWalking (bool)
+* DroppedLoot (List<Loot>)
 ## Methods:
 * FrmLevel_Load(object sender, EventArgs e): Initializes the game UI.
 * OnEnemyDeath(Enemy enemy): Removes a dead enemy from the game and triggers timer to load and dispose of death animation.
@@ -23,3 +24,4 @@ The main game window.
 * Fight(Enemy enemy): Initializes a FrmBattle with enemy.
 * ShowInventory(): Shows the player's inventory in a separate frame.
 * FrmLevel_KeyDown(object sender, EventArgs e): Detects keypress events in the game, which are used for player movement, animations and actions, and opening UI elements.
+* OnGoldLooted(Enemy enemy): Adds gold to the players inventory and removes the looted gold from the screen.
