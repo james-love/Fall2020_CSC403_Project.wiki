@@ -9,10 +9,10 @@ Vector2 class.
 * Position (Position)
 * Collider (Collider)
 ## Methods:
-* Move: Moves the character by MoveSpeed
-* MoveBack: Changes MoveSpeed to match this direction
-* GoLeft: Changes MoveSpeed to match this direction
-* GoRight: Changes MoveSpeed to match this direction
-* GoUp: Changes MoveSpeed to match this direction
-* GoDown: Changes MoveSpeed to match this direction
-* ResetMoveSpeed: Changes MoveSpeed to match this direction
+* Move(): Moves the character by MoveSpeed
+* MoveBack(): Changes MoveSpeed to match this direction
+* GoLeft(): Changes MoveSpeed to match this direction
+* GoRight(): Changes MoveSpeed to match this direction
+* GoUp(): Changes MoveSpeed to match this direction
+* GoDown(): Changes MoveSpeed to match this direction
+* ResetMoveSpeed(): Changes MoveSpeed to match this direction
