@@ -37,7 +37,7 @@
 ***
 
 ## Version
-* Current Version
+* [Current Version](https://github.com/james-love/Fall2020_CSC403_Project/wiki/Beta-1.0)
 * [In Development](https://github.com/james-love/Fall2020_CSC403_Project/wiki/In-Development)
 
 ***
