@@ -8,5 +8,5 @@ Base class for NPC and Player characters.
 * strength (float)
 * Alive (bool)
 ## Methods:
-* OnAttack : Decrements the health of the BattleCharacter
-* AlterHealth: Increments the health of the BattleCharacter
+* OnAttack(int amount): Decrements the health of the BattleCharacter
+* AlterHealth(int amount): Increments the health of the BattleCharacter
