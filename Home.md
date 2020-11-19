@@ -32,7 +32,7 @@
 ***
 
 ## Pipeline
-* Pipeline Versioning
+* [Pipeline Versioning](https://github.com/james-love/Fall2020_CSC403_Project/wiki/Pipeline-Versioning)
 
 ***
 
