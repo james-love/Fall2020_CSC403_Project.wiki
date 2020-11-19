@@ -4,7 +4,7 @@ The player's inventory; contains InventoryObjects.
 
 ## Class Variables:
 * MaxInventorySize (int)
-* inventory[] (InventoryObject)
+* inventory (InventoryObject[])
 ## Methods:
 * GetInventory(): Returns the objects in inventory as an array
 * AddToInventory(InventoryObject iObj): Adds an InventoryObject to the inventory
