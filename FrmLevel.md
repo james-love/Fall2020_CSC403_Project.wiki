@@ -12,7 +12,7 @@ The main game window.
 * PlayerWalking (bool)
 ## Methods:
 * FrmLevel_Load(object sender, EventArgs e): Initializes the game UI.
-* OnEnemyDeath(Enemy enemy): Removes a dead enemy from the game.
+* OnEnemyDeath(Enemy enemy): Removes a dead enemy from the game and triggers timer to load and dispose of death animation.
 * CreatePosition(PictureBox pic): Returns the Vector2 location of pic.
 * CreateCollider(PictureBox pic, int padding): Returns a collider at location pic of size padding.
 * FrmLevel_KeyUp(object sender, EventArgs e): Stops the player's movement.
