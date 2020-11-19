@@ -7,4 +7,4 @@ The playable character's class.
 * Stats (Stats)
 * EquippedWeapon (IWeapon)
 ## Methods:
-* GetInventory: Returns the Player's inventory
+* GetInventory(): Returns the Player's inventory
