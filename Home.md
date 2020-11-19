@@ -26,6 +26,5 @@
 * * [FrmExperience](https://github.com/james-love/Fall2020_CSC403_Project/wiki/FrmExperience)
 * * [HealthPotion](https://github.com/james-love/Fall2020_CSC403_Project/wiki/HealthPotion)
 * * [Sword](https://github.com/james-love/Fall2020_CSC403_Project/wiki/Sword)
-* [NPC]()
-* [Stats]()
-* [Vector2]()
+* [Stats](https://github.com/james-love/Fall2020_CSC403_Project/wiki/Stats)
+* [Vector2](https://github.com/james-love/Fall2020_CSC403_Project/wiki/Vector2)
