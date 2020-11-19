@@ -1,6 +1,5 @@
 # Character.cs
-Contains movement mechanics for game characters using the 
-Vector2 class.
+The playable character's class.
 ***
 
 ## Class Variables:
