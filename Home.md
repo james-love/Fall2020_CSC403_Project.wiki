@@ -42,5 +42,5 @@
 ***
 
 ## Contributors
-* Internal
-* External
+* [Internal](https://github.com/james-love/Fall2020_CSC403_Project/wiki/Internal-Contributors)
+* [External](https://github.com/james-love/Fall2020_CSC403_Project/wiki/External-Contributors)
