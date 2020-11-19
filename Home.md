@@ -4,10 +4,10 @@
 
 ## Documentation:
 ### Fall2020_CSC403_Project
-* FrmBattle
-* FrmInventory
-* FrmLevel
-* Program
+* [FrmBattle](https://github.com/james-love/Fall2020_CSC403_Project/wiki/FrmBattle)
+* [FrmInventory](https://github.com/james-love/Fall2020_CSC403_Project/wiki/FrmInventory)
+* [FrmLevel](https://github.com/james-love/Fall2020_CSC403_Project/wiki/FrmLevel)
+* [Program]()
 
 ***
 
@@ -28,15 +28,3 @@
 * * [Sword](https://github.com/james-love/Fall2020_CSC403_Project/wiki/Sword)
 * [Stats](https://github.com/james-love/Fall2020_CSC403_Project/wiki/Stats)
 * [Vector2](https://github.com/james-love/Fall2020_CSC403_Project/wiki/Vector2)
-
-
-***
-
-### Versioning
-* [Pipeline](https://github.com/james-love/Fall2020_CSC403_Project/wiki/Pipeline-Versioning)
-
-
-***
-
-### Contributors
-* [Contributors](https://github.com/james-love/Fall2020_CSC403_Project/wiki/Contributers)
