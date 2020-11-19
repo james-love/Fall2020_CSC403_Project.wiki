@@ -13,7 +13,7 @@
 
 ### MyGameLibrary:
 * [Character](https://github.com/james-love/Fall2020_CSC403_Project/wiki/Character.cs)
-* BattleCharacter
+* [BattleCharacter](https://github.com/james-love/Fall2020_CSC403_Project/wiki/BattleCharacter)
 * Player
 * Collider
 * Enemy
