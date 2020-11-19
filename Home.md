@@ -34,3 +34,9 @@
 
 ### Versioning
 * [Pipeline](https://github.com/james-love/Fall2020_CSC403_Project/wiki/Pipeline-Versioning)
+
+
+***
+
+### Contributors
+* [Contributors](https://github.com/james-love/Fall2020_CSC403_Project/wiki/Contributers)
