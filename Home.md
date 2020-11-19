@@ -17,6 +17,7 @@
 * [Player](https://github.com/james-love/Fall2020_CSC403_Project/wiki/Player)
 * [Collider](https://github.com/james-love/Fall2020_CSC403_Project/wiki/Collider)
 * [Enemy](https://github.com/james-love/Fall2020_CSC403_Project/wiki/Enemy)
+* [Loot](https://github.com/james-love/Fall2020_CSC403_Project/wiki/Loot)
 * [Inventory](https://github.com/james-love/Fall2020_CSC403_Project/wiki/Inventory)
 * [InventoryObject](https://github.com/james-love/Fall2020_CSC403_Project/wiki/InventoryObject)
 * Inventory Items
