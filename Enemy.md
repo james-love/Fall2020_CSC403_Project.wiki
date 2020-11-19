@@ -7,4 +7,4 @@ Enemy character class.
 * Icon (PictureBox)
 * Color (Color)
 ## Methods:
-* OnDeath: Handles death mechanics of the enemy.
+* OnDeath(): Handles death mechanics of the enemy.
